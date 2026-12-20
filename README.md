@@ -12,6 +12,10 @@
 | [copilot-sdk-lab](https://github.com/claude4688/copilot-sdk-lab) | 8B 小模型能不能當線上業務 | 自動評測 42 段對話：jailbreak 客人 **6/6 沒拿到折扣**，編造的回覆 **0** |
 | [tw-stock-analytics](https://github.com/claude4688/tw-stock-analytics) | 讓 AI coding agent 依規格實作一個數字不能錯的系統 | 21 條偏離紀錄抓到規格本身的錯；LLM 只寫敘述、不准算數字 |
 
+**也在本機試過影片生成**（MiniMax-H3 8-bit、Apple Silicon）：10 秒 960×544 約 1.5 分鐘，記憶體峰值約 26 GB。
+
+<img src="assets/local-video-shiba.gif" width="400" alt="本機生成的影片：柴犬走在櫻花河岸">
+
 ## 做事的方法
 
 - **先量再改。** 每個改動都要有前後的實測數字。
